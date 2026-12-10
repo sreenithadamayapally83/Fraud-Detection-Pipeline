@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.db
+*.pyc
+data/raw/
+data/curated/
+.venv/
